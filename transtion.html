@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .button {
+        height: 40px;
+        padding: 0;
+        background-color: blue;
+        transition: all 1s linear;
+      }
+      .button:hover {
+        color: #fff;
+        background-color: red;
+      }
+      .tramsform {
+        margin-top: 10px;
+        height: 100px;
+        width: 100px;
+        background-color: red;
+        transition: all 0.5s linear;
+      }
+      .tramsform:hover {
+        /* transform: scale(0.5); */
+        /* transform: rotate(90deg); */
+        /* transform: skew(20deg); */
+        transform: translate(10px, 20px);
+      }
+    </style>
+  </head>
+  <body>
+    <button class="button">Button</button>
+    <div class="tramsform">Tramsform</div>
+  </body>
+</html>

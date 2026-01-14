@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .inline {
+        background-color: red;
+        display: inline;
+        /* Ko sử dụng đc width and height */
+        margin: 20px;
+        /* Chỉ đc left - right */
+      }
+      .block {
+        background-color: blue;
+        display: block;
+        height: 40px;
+        width: 100%;
+        padding: 100px;
+      }
+      .inline-block {
+        display: inline-block;
+        background-color: green;
+        width: 100px;
+        height: 40px;
+      }
+      .display-none {
+        background-color: yellow;
+        display: none;
+      }
+      .hidder {
+        visibility: hidden;
+        height: 100px;
+        width: 500px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="inline">Display Inline</div>
+    <span class="block">Display Block</span>
+    <div class="inline-block">Display Inline-Block</div>
+    <div class="display-none">Display None</div>
+    <div class="hidder">Hidden</div>
+  </body>
+</html>
